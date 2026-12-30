@@ -1,0 +1,5 @@
+CREDIT DECISION TEMPLATE v1.3
+Application : APP-ID-000605
+Net Monthly Income (IDR) 9.39O.000
+Existing Obligations (IDR) 7,24 jt
+Analyst A08  Decision: APPROVE

@@ -1,0 +1,262 @@
+{
+  "policy_illustrative": {
+    "ID": {
+      "currency": "IDR",
+      "monthly_rate": 0.016,
+      "upfront_fee_pct": 0.03,
+      "fee_capitalised": true,
+      "tenors": [
+        36,
+        42,
+        48
+      ],
+      "max_foir": 0.6,
+      "max_loan_x_income": 8,
+      "round_to": 1000
+    },
+    "PH": {
+      "currency": "PHP",
+      "monthly_rate": 0.019,
+      "upfront_fee_pct": 0.03,
+      "fee_capitalised": true,
+      "tenors": [
+        24,
+        36
+      ],
+      "max_foir": 0.5,
+      "max_loan_x_income": 6,
+      "round_to": 10
+    }
+  },
+  "cases": [
+    {
+      "case_id": "R1",
+      "country": "ID",
+      "net_income": 14200000,
+      "rent": 2500000,
+      "other_fixed_obligations": 0,
+      "loans": [
+        {
+          "loan_ref": "R1-L1",
+          "lender": "PT Dana Kilat Indonesia",
+          "type": "P2P",
+          "outstanding": 6461000,
+          "monthly_payment": 1441000,
+          "remaining_months": 6,
+          "quoted_rate": "0.3% per hari",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R1-L2",
+          "lender": "Bank Arunika",
+          "type": "CREDIT_CARD",
+          "outstanding": 19576000,
+          "monthly_payment": 2000000,
+          "remaining_months": null,
+          "quoted_rate": "1.95% per bulan",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R1-L3",
+          "lender": "Bank Sentosa",
+          "type": "KTA",
+          "outstanding": 41286000,
+          "monthly_payment": 2135000,
+          "remaining_months": 22,
+          "quoted_rate": "11.5% p.a. flat",
+          "early_settlement_fee_pct": 0.02,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R1-L4",
+          "lender": "PT PayNanti Indonesia",
+          "type": "PAYLATER",
+          "outstanding": 2400000,
+          "monthly_payment": 800000,
+          "remaining_months": 3,
+          "quoted_rate": "0% cicilan (promo)",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R1-L5",
+          "lender": "PT Mitra Multifinance",
+          "type": "MULTIFINANCE",
+          "outstanding": 10793000,
+          "monthly_payment": 0,
+          "remaining_months": null,
+          "quoted_rate": "2.1% per bulan",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 5,
+          "dpd": 210,
+          "mn_settlement_estimate_pct": 0.55
+        },
+        {
+          "loan_ref": "R1-L6",
+          "lender": "PT Pinjam Cepat Teknologi",
+          "type": "P2P",
+          "outstanding": 4401000,
+          "monthly_payment": 1449000,
+          "remaining_months": 4,
+          "quoted_rate": "0.4% per hari",
+          "early_settlement_fee_pct": 0.04,
+          "collectibility": 1,
+          "dpd": 0
+        }
+      ]
+    },
+    {
+      "case_id": "R2",
+      "country": "ID",
+      "net_income": 7200000,
+      "rent": 1800000,
+      "other_fixed_obligations": 0,
+      "loans": [
+        {
+          "loan_ref": "R2-L1",
+          "lender": "PT Dana Kilat Indonesia",
+          "type": "P2P",
+          "outstanding": 5736000,
+          "monthly_payment": 1475000,
+          "remaining_months": 5,
+          "quoted_rate": "0.3% per hari",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R2-L2",
+          "lender": "PT Rupiah Mudah Digital",
+          "type": "P2P",
+          "outstanding": 7701000,
+          "monthly_payment": 1641000,
+          "remaining_months": 6,
+          "quoted_rate": "0.25% per hari",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 2,
+          "dpd": 45
+        },
+        {
+          "loan_ref": "R2-L3",
+          "lender": "PT Kredit Sahabat Fintek",
+          "type": "P2P",
+          "outstanding": 2904000,
+          "monthly_payment": 1179000,
+          "remaining_months": 3,
+          "quoted_rate": "0.35% per hari",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R2-L4",
+          "lender": "Bank Arunika",
+          "type": "CREDIT_CARD",
+          "outstanding": 25585000,
+          "monthly_payment": 1500000,
+          "remaining_months": null,
+          "quoted_rate": "2.1% per bulan",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R2-L5",
+          "lender": "Bank Nusa Raya",
+          "type": "CREDIT_CARD",
+          "outstanding": 17576000,
+          "monthly_payment": 1200000,
+          "remaining_months": null,
+          "quoted_rate": "2.25% per bulan",
+          "early_settlement_fee_pct": 0,
+          "collectibility": 1,
+          "dpd": 0
+        },
+        {
+          "loan_ref": "R2-L6",
+          "lender": "Bank Sentosa",
+          "type": "KTA",
+          "outstanding": 27355000,
+          "monthly_payment": 1682000,
+          "remaining_months": 20,
+          "quoted_rate": "14% p.a. flat",
+          "early_settlement_fee_pct": 0.02,
+          "collectibility": 1,
+          "dpd": 0
+        }
+      ]
+    },
+    {
+      "case_id": "R3",
+      "country": "PH",
+      "net_income": 41000,
+      "rent": 8000,
+      "other_fixed_obligations": 0,
+      "loans": [
+        {
+          "loan_ref": "R3-L1",
+          "lender": "PeraAgad App",
+          "type": "ONLINE_LOAN",
+          "outstanding": 9600,
+          "monthly_payment": 7060,
+          "remaining_months": 2,
+          "quoted_rate": "1% per day",
+          "early_settlement_fee_pct": 0,
+          "past_due_days": 0
+        },
+        {
+          "loan_ref": "R3-L2",
+          "lender": "Island Lending Corp",
+          "type": "SALARY_LOAN",
+          "outstanding": 83370,
+          "monthly_payment": 7050,
+          "remaining_months": 18,
+          "quoted_rate": "3% per month add-on",
+          "early_settlement_fee_pct": 0.03,
+          "past_due_days": 0
+        },
+        {
+          "loan_ref": "R3-L3",
+          "lender": "Metro Bank PH",
+          "type": "CREDIT_CARD",
+          "outstanding": 62220,
+          "monthly_payment": 4000,
+          "remaining_months": null,
+          "quoted_rate": "3% per month",
+          "early_settlement_fee_pct": 0,
+          "past_due_days": 0
+        },
+        {
+          "loan_ref": "R3-L4",
+          "lender": "Luzon Motor Finance",
+          "type": "AUTO_MOTOR",
+          "secured": true,
+          "outstanding": 72520,
+          "monthly_payment": 3880,
+          "remaining_months": 24,
+          "quoted_rate": "1.2% per month add-on",
+          "early_settlement_fee_pct": 0.05,
+          "past_due_days": 0
+        },
+        {
+          "loan_ref": "R3-L5",
+          "lender": "CashGo PH",
+          "type": "ONLINE_LOAN",
+          "outstanding": 26310,
+          "monthly_payment": 0,
+          "remaining_months": null,
+          "quoted_rate": "0.8% per day",
+          "early_settlement_fee_pct": 0,
+          "past_due_days": 120,
+          "mn_settlement_estimate_pct": 0.5
+        }
+      ]
+    }
+  ]
+}

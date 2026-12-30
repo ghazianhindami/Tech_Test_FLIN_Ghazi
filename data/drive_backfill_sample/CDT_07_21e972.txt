@@ -1,0 +1,5 @@
+CREDIT DECISION TEMPLATE v1.3
+Application : APP-ID-000877
+Net Monthly Income (IDR) 15.77O.000
+Existing Obligations (IDR) 11.280.000
+Analyst A04  Decision: REFER_MN

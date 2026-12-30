@@ -1,0 +1,5 @@
+CREDIT DECISION TEMPLATE v1.3
+Application : APP-ID-000800
+Net Monthly Income (IDR) 8,38 jt
+Existing Obligations (IDR) 7.600.000
+Analyst A07  Decision: DECLINE

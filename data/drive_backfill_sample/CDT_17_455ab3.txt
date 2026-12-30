@@ -1,0 +1,7 @@
+FLIN - TEMPLATE KEPUTUSAN KREDIT (v2)
+No. Aplikasi : APP-ID-000194
+Analis : A06
+Penghasilan Bersih / bln : Rp 7,89 jt
+Total Cicilan Eksisting : Rp 5.15O.000
+Rekomendasi Analis : Setuju
+Catatan : slip gaji 3 bln lengkap

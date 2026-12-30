@@ -1,0 +1,7 @@
+FLIN - TEMPLATE KEPUTUSAN KREDIT (v2)
+No. Aplikasi : APP-ID-000552
+Analis : A02
+Penghasilan Bersih / bln : Rp 15.12O.000
+Total Cicilan Eksisting : Rp 10,55 jt
+Rekomendasi Analis : Alihkan ke M&N
+Catatan : slip gaji tidak lengkap, verifikasi via telp

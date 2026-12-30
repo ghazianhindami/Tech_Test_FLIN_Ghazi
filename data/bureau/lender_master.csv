@@ -1,0 +1,10 @@
+lender_id,canonical_name,facility_type,known_aliases,afpi_platform_name
+LDR001,PT Dana Kilat Indonesia,P2P,DANA KILAT|PT. Dana Kilat Indonesia|DanaKilat,DanaKilat
+LDR002,PT Pinjam Cepat Teknologi,P2P,PINJAM CEPAT|PT. Pinjam Cepat Tek.|PinjamCepat,PinjamCepat
+LDR003,PT Rupiah Mudah Digital,P2P,RUPIAH MUDAH|PT Rupiah Mudah Dig.,RupiahMudah
+LDR004,PT Kredit Sahabat Fintek,P2P,KREDIT SAHABAT|Kredit Sahabat Fintek,KreditSahabat
+LDR005,Bank Arunika,CREDIT_CARD,BANK ARUNIKA|PT Bank Arunika Tbk,
+LDR006,Bank Sentosa,KTA,BANK SENTOSA|PT Bank Sentosa Tbk,
+LDR007,Bank Nusa Raya,CREDIT_CARD,BANK NUSA RAYA|PT Bank Nusa Raya,
+LDR008,PT Mitra Multifinance,MULTIFINANCE,MITRA MULTIFINANCE|PT. Mitra Multi Finance,
+LDR009,PT PayNanti Indonesia,PAYLATER,PAYNANTI|PT PayNanti Indonesia,
