@@ -1,0 +1,4 @@
+version: 2
+models:
+  - name: int_payment_status
+    description: "Semua transaksi termasuk pembatalan dan duplikasi. Gunakan valid = 1 untuk alokasi cicilan."

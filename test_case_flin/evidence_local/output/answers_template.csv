@@ -1,0 +1,53 @@
+metric_id,description,scope,value,how_computed (query/notebook reference),notes
+M01,CRM lead rows excluding test/QA records,ID,4375,analyses/evidence_answer/ev_M01.sql | int_crm_leads_flagged,Jumlah lead termasuk akun uji dan QA = 4470
+M01,CRM lead rows excluding test/QA records,PH,1845,analyses/evidence_answer/ev_M01.sql | int_crm_leads_flagged,Jumlah lead termasuk akun uji dan QA = 1905
+M02,Test/QA lead rows identified,ID,95,analyses/evidence_answer/ev_M02.sql | int_crm_leads_flagged,
+M02,Test/QA lead rows identified,PH,60,analyses/evidence_answer/ev_M02.sql | int_crm_leads_flagged,
+M03,Unique normalised phone numbers (excluding test/QA),ID,3108,analyses/evidence_answer/ev_M03.sql | int_crm_leads_flagged,
+M03,Unique normalised phone numbers (excluding test/QA),PH,1286,analyses/evidence_answer/ev_M03.sql | int_crm_leads_flagged,
+M04,Phone numbers shared by clearly different people,ID,14,analyses/evidence_answer/ev_M04.sql | int_crm_leads_flagged,
+M04,Phone numbers shared by clearly different people,PH,6,analyses/evidence_answer/ev_M04.sql | int_crm_leads_flagged,
+M05,Unique individuals in the CRM (your best estimate),ID,3122,analyses/evidence_answer/ev_M05.sql | int_crm_leads_flagged,Nama dan nomor yang sama dalam satu negara dihitung sebagai satu orang.
+M05,Unique individuals in the CRM (your best estimate),PH,1292,analyses/evidence_answer/ev_M05.sql | int_crm_leads_flagged,Nama dan nomor yang sama dalam satu negara dihitung sebagai satu orang.
+M06,"Leads created in October 2026 (local time, excluding test/QA)",ID,269,analyses/evidence_answer/ev_M06.sql | int_crm_leads_flagged,
+M06,"Leads created in October 2026 (local time, excluding test/QA)",PH,94,analyses/evidence_answer/ev_M06.sql | int_crm_leads_flagged,
+M07,Applications,ID,1251,analyses/evidence_answer/ev_M07.sql | int_application_override,
+M07,Applications,PH,338,analyses/evidence_answer/ev_M07.sql | int_application_override,
+M08,Unique applicants (persons),ID,1179,analyses/evidence_answer/ev_M08.sql | int_application_override,
+M08,Unique applicants (persons),PH,326,analyses/evidence_answer/ev_M08.sql | int_application_override,
+M09,Loans,ID,799,analyses/evidence_answer/ev_M09.sql | int_loans_adjusted,
+M09,Loans,PH,138,analyses/evidence_answer/ev_M09.sql | int_loans_adjusted,
+M10,Loans with a unit-of-measure error in loans.csv,ID,0,analyses/evidence_answer/ev_M10.sql | int_loans_adjusted,Aturan koreksi satuan hanya diterapkan pada pinjaman Filipina.
+M10,Loans with a unit-of-measure error in loans.csv,PH,17,analyses/evidence_answer/ev_M10.sql | int_loans_adjusted,Pokok melebihi 10 kali nilai pengajuan. Pokok dan cicilan diduga tercatat dalam sen.
+M11,Duplicate payment rows in payments.csv,ALL,184,analyses/evidence_answer/ev_M11.sql | int_payment_status,
+M12,Payments that were reversed,ALL,186,analyses/evidence_answer/ev_M12.sql | int_payment_status,
+M13,Net collections with local payment date in November 2026 (local currency),ID,2979235000,analyses/evidence_answer/ev_M13.sql | int_payment_status,Sebelum koreksi = 3148990000
+M13,Net collections with local payment date in November 2026 (local currency),PH,1234302,analyses/evidence_answer/ev_M13.sql | int_payment_status,Sebelum koreksi = 1341492
+M14a,Active loans in DPD bucket Current (0) as of 30-Nov-2026,ID,677,analyses/evidence_answer/ev_M14a.sql | fct_loan_snapshot,Sebelum koreksi = 704
+M14a,Active loans in DPD bucket Current (0) as of 30-Nov-2026,PH,118,analyses/evidence_answer/ev_M14a.sql | fct_loan_snapshot,Sebelum koreksi = 106
+M14b,Active loans in DPD bucket 1-29,ID,81,analyses/evidence_answer/ev_M14b.sql | fct_loan_snapshot,Sebelum koreksi = 55
+M14b,Active loans in DPD bucket 1-29,PH,16,analyses/evidence_answer/ev_M14b.sql | fct_loan_snapshot,Sebelum koreksi = 12
+M14c,Active loans in DPD bucket 30-59,ID,9,analyses/evidence_answer/ev_M14c.sql | fct_loan_snapshot,Sebelum koreksi = 11
+M14c,Active loans in DPD bucket 30-59,PH,2,analyses/evidence_answer/ev_M14c.sql | fct_loan_snapshot,Sebelum koreksi = 1
+M14d,Active loans in DPD bucket 60-89,ID,4,analyses/evidence_answer/ev_M14d.sql | fct_loan_snapshot,Sebelum koreksi = 1
+M14d,Active loans in DPD bucket 60-89,PH,0,analyses/evidence_answer/ev_M14d.sql | fct_loan_snapshot,Sebelum koreksi = 17
+M14e,Active loans in DPD bucket 90+,ID,28,analyses/evidence_answer/ev_M14e.sql | fct_loan_snapshot,Sebelum koreksi = 28
+M14e,Active loans in DPD bucket 90+,PH,2,analyses/evidence_answer/ev_M14e.sql | fct_loan_snapshot,Sebelum koreksi = 2
+M15,On-time rate for instalments due in October 2026,ID,0.632928475033738,analyses/evidence_answer/ev_M15.sql | fct_instalments,Rasio sebelum koreksi = 0.669365721997301
+M15,On-time rate for instalments due in October 2026,PH,0.68695652173913,analyses/evidence_answer/ev_M15.sql | fct_instalments,Rasio sebelum koreksi = 0.643478260869565
+M16,Loans mature for the 6-MOB bad definition,ID,488,analyses/evidence_answer/ev_M16.sql | fct_loan_snapshot,Sebelum koreksi = 488
+M16,Loans mature for the 6-MOB bad definition,PH,34,analyses/evidence_answer/ev_M16.sql | fct_loan_snapshot,Sebelum koreksi = 34
+M17,Bad loans (30+ DPD within instalments 1–6),ID,21,analyses/evidence_answer/ev_M17.sql | fct_loan_snapshot,Sebelum koreksi = 18
+M17,Bad loans (30+ DPD within instalments 1–6),PH,2,analyses/evidence_answer/ev_M17.sql | fct_loan_snapshot,Sebelum koreksi = 2
+M18,Bad rate (M17 / M16),ID,0.0430327868852459,analyses/evidence_answer/ev_M18.sql | fct_loan_snapshot,Rasio sebelum koreksi = 0.0368852459016393
+M18,Bad rate (M17 / M16),PH,0.0588235294117647,analyses/evidence_answer/ev_M18.sql | fct_loan_snapshot,Rasio sebelum koreksi = 0.0588235294117647
+M19,Policy overrides by the rule in the brief,ALL,43,analyses/evidence_answer/ev_M19.sql | int_application_override,
+M20,Overrides flagged in override_flag,ALL,16,analyses/evidence_answer/ev_M20.sql | int_application_override,
+M23a,CLIK facility rows,ID,4666,analyses/evidence_answer/ev_M23a.sql | int_bureau_tradelines,
+M23b,AFPI rows,ID,3052,analyses/evidence_answer/ev_M23b.sql | int_bureau_tradelines,
+M23c,P2P loans reported in both CLIK and AFPI,ID,924,analyses/evidence_answer/ev_M23c.sql | int_bureau_tradelines,
+M23d,Unique tradelines after de-duplication,ID,6794,analyses/evidence_answer/ev_M23d.sql | int_bureau_tradelines,Total catatan CLIK dan AFPI sebelum menghapus duplikasi = 7718
+M24,OCR files where net income disagrees with applications.csv (list file names),ID,4,analyses/evidence_answer/ev_M24.sql | int_ocr_reconciliation,CDT_07_21e972.txt; CDT_12_306b5f.txt; CDT_22_55eb9a.txt; CDT_28_659d04.txt
+M25,"Debt Reco: new loan principal, tenor and instalment for R1, R2 and R3 (or why no loan)",R1,11369000 / 36 / 418000,analyses/evidence_answer/ev_M25.sql | int_debt_options,Pokok dan cicilan dalam IDR. Tenor dalam bulan. Ini tenor terpendek yang memenuhi batas FOIR dan pokok.
+M25,"Debt Reco: new loan principal, tenor and instalment for R1, R2 and R3 (or why no loan)",R2,NO LOAN,analyses/evidence_answer/ev_M25.sql | int_debt_options,Masih ada tunggakan. Periksa kemampuan bayar sebelum menawarkan pinjaman baru.
+M25,"Debt Reco: new loan principal, tenor and instalment for R1, R2 and R3 (or why no loan)",R3,98340 / 36 / 3800,analyses/evidence_answer/ev_M25.sql | int_debt_options,Pokok dan cicilan dalam PHP. Tenor dalam bulan. Ini tenor terpendek yang memenuhi batas FOIR dan pokok.

@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: mart_answers
+    description: "52 rows keyed by metric_id and scope. All values stored as text for M25."
+    columns:
+      - name: value
+        data_tests: [not_null]
+  - name: fct_instalments
+    description: "One row per scenario, loan and instalment. Filter scenario='clean' for final metrics."

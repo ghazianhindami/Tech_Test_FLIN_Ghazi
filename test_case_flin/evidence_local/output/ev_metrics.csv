@@ -1,0 +1,53 @@
+metric_id,scope,answer_value,notes
+M13,ID,2979235000,Sebelum koreksi = 3148990000
+M13,PH,1234302,Sebelum koreksi = 1341492
+M14a,ID,677,Sebelum koreksi = 704
+M14a,PH,118,Sebelum koreksi = 106
+M14b,ID,81,Sebelum koreksi = 55
+M14b,PH,16,Sebelum koreksi = 12
+M14c,ID,9,Sebelum koreksi = 11
+M14c,PH,2,Sebelum koreksi = 1
+M14d,ID,4,Sebelum koreksi = 1
+M14d,PH,0,Sebelum koreksi = 17
+M14e,ID,28,Sebelum koreksi = 28
+M14e,PH,2,Sebelum koreksi = 2
+M15,ID,0.632928475033738,Rasio sebelum koreksi = 0.669365721997301
+M15,PH,0.68695652173913,Rasio sebelum koreksi = 0.643478260869565
+M16,ID,488,Sebelum koreksi = 488
+M16,PH,34,Sebelum koreksi = 34
+M17,ID,21,Sebelum koreksi = 18
+M17,PH,2,Sebelum koreksi = 2
+M18,ID,0.0430327868852459,Rasio sebelum koreksi = 0.0368852459016393
+M18,PH,0.0588235294117647,Rasio sebelum koreksi = 0.0588235294117647
+M01,ID,4375,Jumlah lead termasuk akun uji dan QA = 4470
+M01,PH,1845,Jumlah lead termasuk akun uji dan QA = 1905
+M02,ID,95,
+M02,PH,60,
+M03,ID,3108,
+M03,PH,1286,
+M04,ID,14,
+M04,PH,6,
+M05,ID,3122,Nama dan nomor yang sama dalam satu negara dihitung sebagai satu orang.
+M05,PH,1292,Nama dan nomor yang sama dalam satu negara dihitung sebagai satu orang.
+M06,ID,269,
+M06,PH,94,
+M07,ID,1251,
+M07,PH,338,
+M08,ID,1179,
+M08,PH,326,
+M09,ID,799,
+M09,PH,138,
+M10,ID,0,Aturan koreksi satuan hanya diterapkan pada pinjaman Filipina.
+M10,PH,17,Pokok melebihi 10 kali nilai pengajuan. Pokok dan cicilan diduga tercatat dalam sen.
+M11,ALL,184,
+M12,ALL,186,
+M19,ALL,43,
+M20,ALL,16,
+M23a,ID,4666,
+M23b,ID,3052,
+M23c,ID,924,
+M23d,ID,6794,Total catatan CLIK dan AFPI sebelum menghapus duplikasi = 7718
+M24,ID,4,CDT_07_21e972.txt; CDT_12_306b5f.txt; CDT_22_55eb9a.txt; CDT_28_659d04.txt
+M25,R1,11369000 / 36 / 418000,Pokok dan cicilan dalam IDR. Tenor dalam bulan. Ini tenor terpendek yang memenuhi batas FOIR dan pokok.
+M25,R2,NO LOAN,Masih ada tunggakan. Periksa kemampuan bayar sebelum menawarkan pinjaman baru.
+M25,R3,98340 / 36 / 3800,Pokok dan cicilan dalam PHP. Tenor dalam bulan. Ini tenor terpendek yang memenuhi batas FOIR dan pokok.

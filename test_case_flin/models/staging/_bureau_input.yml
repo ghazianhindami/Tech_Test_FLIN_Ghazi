@@ -1,0 +1,8 @@
+version: 2
+sources:
+  - name: ev_bureau_input
+    database: flin-test-case-ghazi
+    schema: dev
+    tables:
+      - name: clik_facilities
+        description: Facilities from the Python loader, one row per request and position.

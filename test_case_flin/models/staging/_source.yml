@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: flin
+    database: flin-test-case-ghazi
+    schema: dev
+    tables:
+      - name: applications
+      - name: crm_leads
+      - name: loans
+      - name: payments
+      - name: afpi_p2
+      - name: cic_ph
+      - name: clik_requests
+      - name: clik_responses
+      - name: lender_master

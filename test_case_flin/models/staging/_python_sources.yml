@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: flin_python
+    database: flin-test-case-ghazi
+    schema: dev
+    tables:
+      - name: debt_reco_cases
+      - name: debt_reco_loans
+      - name: debt_reco_policy
+      - name: ocr_documents
+      - name: answer_metrics

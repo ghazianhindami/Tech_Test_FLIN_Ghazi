@@ -1,0 +1,4 @@
+case_id,currency,principal,tenor,installment,foir_before,foir_after,verdict
+R1,IDR,11369000.0,36.0,418000.0,0.727112676056338,0.5530281690140845,OK
+R2,IDR,,,,1.455138888888889,,Tunggakan aktif
+R3,PHP,98340.0,36.0,3800.0,0.7314634146341463,0.48,OK
