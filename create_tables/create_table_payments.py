@@ -24,10 +24,6 @@ schema = [
         "paid_at_utc", "DATETIME", mode="NULLABLE", description="Timestamp of when the payment was made in UTC"
     ),
     bigquery.SchemaField(
-        "status", "STRING", mode="NULLABLE", description="Current status of the payment ['SUCCESS', 'REVERSAL']"
-    ),
-
-    bigquery.SchemaField(
         "amount", "INT64", mode="NULLABLE", description="Amount of the payment"
     ),
 
@@ -38,14 +34,20 @@ schema = [
     bigquery.SchemaField(
         "channel", "STRING", mode="NULLABLE", description="Method used for the payment ['OVO', 'VA_BCA', 'GOPAY', 'INDOMARET', 'VA_MANDIRI', 'GCASH', 'BANK_TRANSFER', '7ELEVEN']"
     ),
+
     bigquery.SchemaField(
-        "ingested_at", "DATETIME", mode="NULLABLE", description="Timestamp of when the payment was ingested"  
+            "status", "STRING", mode="NULLABLE", description="Current status of the payment ['SUCCESS', 'REVERSAL']"
     ),
 
+       bigquery.SchemaField(
+            "reversal_of", "STRING", mode="NULLABLE", description="If the payment is a reversal, this field contains the payment_id of the original payment"
+    ), 
+
     bigquery.SchemaField(
-        "reversal_of", "STRING", mode="NULLABLE", description="If the payment is a reversal, this field contains the payment_id of the original payment"
+        "ingested_at", "DATETIME", mode="NULLABLE", description="Timestamp of when the payment was ingested"  
     )
 
+ 
 ]
 
 table = bigquery.Table(

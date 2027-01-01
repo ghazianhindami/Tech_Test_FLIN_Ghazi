@@ -33,6 +33,10 @@ schema = [
     ),
 
     bigquery.SchemaField(
+        "tenor_months", "INTEGER", mode="NULLABLE" , description="Tenor of the loan in months"
+    ),
+    
+    bigquery.SchemaField(
         "monthly_rate", "FLOAT", mode="NULLABLE" , description="Monthly interest rate for the loan"
     ),
 

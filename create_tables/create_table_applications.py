@@ -17,7 +17,19 @@ schema = [
         "app_id", "STRING", mode="REQUIRED", description="Application ID ",
     ),
     bigquery.SchemaField(
-        "lead_id", "DATE", mode="NULLABLE", description="Lead ID who applied for the loan"
+        "lead_id", "STRING", mode="NULLABLE", description="Lead ID who applied for the loan"
+    ),
+
+    bigquery.SchemaField(
+        "country", "STRING", max_length=2, mode="NULLABLE",description="Country code"
+    ),
+
+    bigquery.SchemaField(
+        "national_id_hash", "STRING", mode="NULLABLE", description="National ID belong to the applicant"
+    ),
+    
+    bigquery.SchemaField(
+        "applied_at", "DATETIME", mode="NULLABLE", description="Date when the application was submitted"
     ),
 
     bigquery.SchemaField(
@@ -25,30 +37,21 @@ schema = [
     ),  
 
     bigquery.SchemaField(
-        "national_id", "STRING", mode="NULLABLE", description="National ID belong to the applicant"
-    ),
-
-    bigquery.SchemaField(
-        "country", "STRING", max_length=2, mode="NULLABLE",description="Country code"
-    ),
-    bigquery.SchemaField(
-        "applied_at", "DATETIME", mode="NULLABLE", description="Date when the application was submitted"
-    ),
-    bigquery.SchemaField(
-        "decision_at", "DATETIME", mode="NULLABLE", description="Date when the decision was made"
-    ),
-    bigquery.SchemaField(
         "score_version", "STRING", mode="NULLABLE", description="Version of the score"
     ),
+    
     bigquery.SchemaField(
         "hybrid_score", "FLOAT", mode="NULLABLE", description="Hybrid score value"
     ),
+
     bigquery.SchemaField(
         "evidence_grade", "STRING", mode="NULLABLE", description="Evidence grade value contain [E1, E2, E3, E4]"
     ),
+
     bigquery.SchemaField(
         "system_recommendation", "STRING", mode="NULLABLE" ,description="System recommendation value ['APPROVE' 'REFER_MN' 'REFER' 'DECLINE' 'MANUAL']"
     ),
+
     bigquery.SchemaField(
         "final_decision", "STRING", mode="NULLABLE", description="Final decision value ['APPROVE' 'REFER_MN' 'REFER' 'DECLINE' 'MANUAL']"
     ),
@@ -64,11 +67,16 @@ schema = [
       bigquery.SchemaField(
         "existing_obligations", "INT64", mode="NULLABLE", description="Existing obligations of the applicant"
     ),
+
+    bigquery.SchemaField(
+        "decision_at", "DATETIME", mode="NULLABLE", description="Date when the decision was made"
+    ),
+ 
       bigquery.SchemaField(
         "last_status_updated_at", "DATETIME", mode="NULLABLE", description="Date when the status was last updated"    
     ),
       bigquery.SchemaField(
-        "collection_flags", "STRING", mode="NULLABLE", description="Flags indicating collection status"
+        "collections_flag", "STRING", mode="NULLABLE", description="Flags indicating collection status"
     )
 
 ]
@@ -79,7 +87,8 @@ table = bigquery.Table(
 )
 
 truetable = client.create_table(
-    table
+    table,
+    exists_ok=True
 )
 
 print(f"Table ready: {truetable.full_table_id}")

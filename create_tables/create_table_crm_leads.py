@@ -34,6 +34,11 @@ schema = [
     bigquery.SchemaField(
         "source_channel", "STRING", mode="NULLABLE", description="Source channel of the lead ['ORGANIC' 'GOOGLE_ADS' 'TIKTOK' 'FB_ADS' 'REFERRAL' 'WA_IMPORT']"
     ),
+
+    bigquery.SchemaField(
+        "employer_name", "STRING", mode="NULLABLE", description="Company name where the applicant is employed"
+    ),
+
     bigquery.SchemaField(
         "stated_income", "STRING", mode="NULLABLE", description="Stated income of the lead it needs to be normalized to a standard format"
     ),
